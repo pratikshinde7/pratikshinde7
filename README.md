@@ -29,24 +29,25 @@ I'm a final-year engineering student from Pune, India, with a deep passion for b
 
 ---
 
-### 📊 GitHub Stats:
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=pratikshinde7&show_icons=true&locale=en&theme=tokyonight" alt="pratikshinde7 github stats" />
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pratikshinde7&theme=tokyonight" alt="pratikshinde7 streak stats" />
-</p>
-<p align="center">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pratikshinde7&layout=compact&locale=en&theme=tokyonight" alt="pratikshinde7 top languages" />
-</p>
-
----
-
 ### 📜 Certifications:
-- _(Add your certifications here)_
-- _(For example: AWS Certified Cloud Practitioner)_
+- Data Visualization in R with ggplot2
+- Foundations of Selenium WebDriver and Java for Automation
+- Fundamentals of Visualization with Tableau
+- Getting Started with Data Visualization in R
+- Introduction to Software Testing
 
 ---
 
 ### 💬 Dev Quote:
-> “Any fool can write code that a computer can understand. Good programmers write code that humans can understand.”
->
-> _- Martin Fowler_
+<table>
+  <tr>
+    <td>
+      <p align="center">
+        <em>"Any fool can write code that a computer can understand. Good programmers write code that humans can understand.”</em>
+      </p>
+      <p align="right">
+        <strong>- Martin Fowler</strong>
+      </p>
+    </td>
+  </tr>
+</table>
